@@ -1,0 +1,91 @@
+﻿登录成功
+
+共 54 个资产
+所有 asset type: {'cmcalc', 'cmsw', 'cmvib', 'cmchan', 'cmfpp'}
+
+===== 每个资产的完整 JSON =====
+
+--- asset type=cmcalc id=0385b179 parent=c428598e-b7ea-4480-9b89-004cafa2ee1f ---
+{
+  "asset": {
+    "id": "0385b179-3844-46c1-9ce5-b51482ceaa7b",
+    "type": "cmcalc",
+    "parent_asset_id": "c428598e-b7ea-4480-9b89-004cafa2ee1f",
+    "propertyList": [
+      {
+        "key": "ChannelUnit",
+        "value": "m",
+        "type": "string"
+      },
+      {
+        "key": "SampleRate",
+        "value": "96000",
+        "type": "double"
+      },
+      {
+        "key": "calculated_kpis",
+        "value": "[\"aPeak\"]",
+        "type": "list-string"
+      },
+      {
+        "key": "cmsw_fixed_speed",
+        "value": "120",
+        "type": "int"
+      },
+      {
+        "key": "cmsw_speed_channel_uuid",
+        "value": "-",
+        "type": "string"
+      },
+      {
+        "key": "cmsw_speed_source",
+        "value": "0",
+        "type": "int"
+      },
+      {
+        "key": "cmsw_vib_channel_uuid",
+        "value": "2B8172308BAF412B",
+        "type": "string"
+      },
+      {
+        "key": "display_name",
+        "value": "aPeak",
+        "type": "string"
+      },
+      {
+        "key": "parental_id",
+        "value": "845BC4B6393F4CE3",
+        "type": "string"
+      },
+      {
+        "key": "task_type",
+        "value": "aPeak",
+        "type": "string"
+      },
+      {
+        "key": "trigger_period",
+        "value": "0",
+        "type": "string"
+      },
+      {
+        "key": "trigger_type",
+        "value": "1",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "inuse",
+  "updated_at": "2026-12-01T10:47:26.273Z"
+}
+
+--- asset type=cmcalc id=050eb485 parent=cbc1d24f-5e73-4baa-8d92-65c663710d2b ---
+python : Traceback (most recent call last):
+所在位置 行:1 字符: 1
++ python "D:\05_算法开发\06 API接口\_check_api.py" 2>&1 | Out-File -FilePath  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\05_算法开发\06 API接口\_check_api.py", line 29, in <module>
+    print(json.dumps(a, indent=2, ensure_ascii=False))
+UnicodeEncodeError: 'gbk' codec can't encode character '\xb2' in position 239: illegal multibyte sequence
